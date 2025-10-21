@@ -14,23 +14,24 @@ function greet(){
 function trivia1(){
     let triviaAnswer = document.getElementById("trivia1-answer");
     
-
     // get values from the form 
-    let chocolateSelected = document.getElementById ("chocolate").checked; 
-    let tunaSelected = document.getElementById ("tuna").checked; 
-    let honeySelected = document.getElementById.checked;
+    let chocolateSelected = document.getElementById("chocolate").checked; 
+    let tunaSelected = document.getElementById("tuna").checked; 
+    let honeySelected = document.getElementById("honey").checked;
+
     
     // give result based off of what they selected 
     if (chocolateSelected) { 
-        triviaAnswer.innerHTML = fname + " you're wrong, sweet tooth maybe?"; 
+        triviaAnswer.innerHTML = fname + ", you're wrong, sweet tooth maybe?"; 
     } 
     else if (tunaSelected){ 
-        triviaAnswer.innerHTML = fname + " you're wrong, cans don't make food last forever!" 
+        triviaAnswer.innerHTML = fname + ", you're wrong, cans don't make food last forever!"; 
     }
     else if (honeySelected){ 
-        triviaAnswer.innerHTML = fname + " good job! osmosis really does work"
+        triviaAnswer.innerHTML = fname + ", good job! Honey really never spoils!";
     }
 }
+
 
 function trivia2(){ 
     let trivia2Answer = document.getElementById("trivia2-answer"); 
@@ -43,12 +44,12 @@ function trivia2(){
 
     // give result based off of what they selected 
     if(contortionSelected) { 
-        trivia2Answer.innerHTML = fname + " good guess! I used to be a contortionist"; 
+        trivia2Answer.innerHTML = fname + " true, I used to be a contortionist"; 
     }
     else if (petDogSelected){
-        trivia2Answer.innerHTML = fname + " I don't have a dog, but Coco is my grandma's"; 
+        trivia2Answer.innerHTML = fname + " false, I don't have a dog, but Coco is my grandma's"; 
     }
     else if (drumsSelected){ 
-        trivia2Answer.innerHTML = fname + " you're right! I do play the drums";
+        trivia2Answer.innerHTML = fname + " true! I do play the drums";
     }
 }
